@@ -26,8 +26,7 @@ while True:
     selected = None
     for menu in menus:
         if menu["id"] == choice:
-            selected = menu
-            break
+            selected = menu["id"]
     # TODO 4. 메뉴를 찾지 못했다면 "없는 메뉴입니다. 다시 선택해주세요."를 출력하고
     #         메뉴 번호 입력으로 돌아가세요. (힌트: continue)
 
